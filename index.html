@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@400;600;900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>CYBER RUNNER</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="start-screen" class="overlay">
+        <h1 class="title">CYBER RUNNER</h1>
+        <div class="shop-container">
+          <div class="shop-title">SKIN REPOSITORY</div>
+          <div class="skins">
+            <button class="skin-btn active" data-skin="default">DEFAULT</button>
+            <button class="skin-btn" data-skin="neon-gold">NEON GOLD</button>
+            <button class="skin-btn" data-skin="phantom">PHANTOM</button>
+          </div>
+        </div>
+        <button id="btn-start" class="btn-start" style="margin-top: 30px;">START RUN</button>
+        <div class="instructions">
+          <div class="desktop-controls">A / D TO MOVE | SPACE TO JUMP</div>
+          <div class="mobile-controls">SWIPE TO MOVE & JUMP</div>
+        </div>
+      </div>
+
+      <div id="game-over" class="overlay hidden">
+        <h2 class="title" style="font-size: 48px;">CONNECTION LOST</h2>
+        <div class="hud-final">
+          <div class="score-container">
+            <span class="score-label">FINAL SCORE: </span>
+            <span id="final-score-value" class="score-value">0</span>
+          </div>
+        </div>
+        <button id="btn-restart" class="btn-start" style="margin-top: 40px; background: #ff4757; color: #fff; box-shadow: 0 0 15px rgba(255, 71, 87, 0.4);">RECONNECT</button>
+      </div>
+
+      <div id="hud" class="hud hidden">
+        <div class="hud-top">
+          <div class="score-container">
+            <span class="score-label">DISTANCE</span>
+            <span id="score-value" class="score-value">0</span>
+          </div>
+          <div class="coin-container">
+            <span class="coin-label">COINS</span>
+            <span id="coin-value" class="coin-value">0</span>
+          </div>
+        </div>
+        <div id="active-powerups" class="powerups-container">
+          <!-- Dynamically added powerup icons -->
+        </div>
+
+        <div class="mission-panel">
+          <div class="mission-label">DAILY OBJECTIVE</div>
+          <div id="mission-text" class="mission-text">COLLECT 50 COINS</div>
+          <div class="progress-bar-bg">
+            <div id="mission-progress" class="progress-bar-fill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="achievement-pop" class="achievement-overlay hidden">
+        <div class="achievement-icon">🏆</div>
+        <div class="achievement-content">
+          <div class="ach-title">GOAL REACHED!</div>
+          <div id="ach-desc" class="ach-desc">500 UNITS CLEARED</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

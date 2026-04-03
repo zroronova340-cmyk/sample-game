@@ -1,0 +1,19 @@
+{
+  "name": "sample-game",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "app:dev": "cross-env NODE_ENV=development electron main-electron.cjs"
+  },
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "vite": "^8.0.1"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  }
+}
